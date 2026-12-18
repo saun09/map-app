@@ -49,21 +49,21 @@ function useSize<T extends HTMLElement>() {
 const BaseMap = memo(function BaseMap({ d, visitedStates }: { d: ReturnType<typeof buildPaths>; visitedStates: Set<string> }) {
   return (
     <>
-      <path d={d.graticule} className="fill-none stroke-ink/10" strokeWidth={0.6} vectorEffect="non-scaling-stroke" />
+      <path d={d.graticule} className="fill-none stroke-white/15" strokeWidth={0.6} vectorEffect="non-scaling-stroke" />
       <g>
         {d.states.map((s) => (
           <path
             key={s.name}
             d={s.d}
-            className={visitedStates.has(s.name) ? 'fill-land-visited' : 'fill-land'}
+            className={visitedStates.has(s.name) ? 'fill-map-visited' : 'fill-map-land'}
             style={{ transition: 'fill 400ms' }}
           >
             <title>{s.name}</title>
           </path>
         ))}
       </g>
-      <path d={d.inner} className="fill-none stroke-border" strokeWidth={0.8} strokeDasharray="3 2" vectorEffect="non-scaling-stroke" />
-      <path d={d.outline} className="fill-none stroke-ink/70" strokeWidth={1.2} vectorEffect="non-scaling-stroke" />
+      <path d={d.inner} className="fill-none stroke-border/70" strokeWidth={0.8} strokeDasharray="3 2" vectorEffect="non-scaling-stroke" />
+      <path d={d.outline} className="fill-none stroke-indigo" strokeWidth={1.4} vectorEffect="non-scaling-stroke" />
     </>
   );
 });
@@ -251,7 +251,7 @@ export function MapView({ places, visits, selectedId, fitKey, onSelect, insets }
   );
 
   return (
-    <div ref={wrapRef} className="relative h-full w-full overflow-hidden bg-sea">
+    <div ref={wrapRef} className="map-sea relative h-full w-full overflow-hidden">
       {paths && (
         <svg
           ref={svgRef}
@@ -289,16 +289,16 @@ export function MapView({ places, visits, selectedId, fitKey, onSelect, insets }
                   }}
                 >
                   <circle r={15} fill="transparent" />
-                  {selected && <circle r={11.5} className="fill-none stroke-ink" strokeWidth={2} />}
+                  {selected && <circle r={11.5} className="fill-none stroke-indigo" strokeWidth={2.2} />}
                   <circle className="pin-focus fill-none stroke-accent" r={11.5} strokeWidth={2.5} />
                   {visited ? (
                     <>
-                      {verified && <circle r={9.5} className="fill-paper stroke-gold" strokeWidth={2} />}
-                      <circle r={7} className="fill-visited stroke-paper" strokeWidth={1.8} />
-                      <path d="M-3 0.2 L-0.9 2.3 L3.1 -2" className="fill-none stroke-paper" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
+                      {verified && <circle r={9.5} className="fill-white stroke-marigold" strokeWidth={2.4} />}
+                      <circle r={7} className="fill-emerald stroke-white" strokeWidth={1.8} />
+                      <path d="M-3 0.2 L-0.9 2.3 L3.1 -2" className="fill-none stroke-white" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" />
                     </>
                   ) : (
-                    <circle r={5} className="fill-unvisited stroke-paper" strokeWidth={1.6} />
+                    <circle r={5} className="fill-unvisited stroke-white" strokeWidth={1.6} />
                   )}
                   {labels.has(p.id) && (() => {
                     const a = LABEL_ATTRS[labels.get(p.id)!];
@@ -315,9 +315,9 @@ export function MapView({ places, visits, selectedId, fitKey, onSelect, insets }
         </svg>
       )}
 
-      <div className="absolute bottom-3 left-3 flex flex-col overflow-hidden rounded-lg border border-ink/20 bg-paper/95 shadow-sm">
+      <div className="absolute bottom-3 left-3 flex flex-col overflow-hidden rounded-xl border-2 border-indigo bg-paper shadow-[3px_3px_0_var(--color-indigo)]">
         <button type="button" className="map-ctrl" onClick={() => zoomBy(1.8)} aria-label="Zoom in">+</button>
-        <button type="button" className="map-ctrl border-y border-ink/15" onClick={() => zoomBy(1 / 1.8)} aria-label="Zoom out">−</button>
+        <button type="button" className="map-ctrl border-y-2 border-indigo/20" onClick={() => zoomBy(1 / 1.8)} aria-label="Zoom out">−</button>
         <button type="button" className="map-ctrl text-xs" onClick={reset} aria-label="Show all of India">⌂</button>
       </div>
     </div>

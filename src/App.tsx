@@ -85,7 +85,7 @@ function TabBar({ tab, onTab, visits }: { tab: Tab; onTab: (t: Tab) => void; vis
     }
   };
   return (
-    <nav className="border-t border-ink/15 bg-paper pb-[env(safe-area-inset-bottom)]">
+    <nav className="theme-night toran-top pt-6 pb-[env(safe-area-inset-bottom)]">
       <div role="tablist" aria-label="Sections" className="mx-auto flex max-w-md" onKeyDown={onKey}>
         {tabs.map((t) => (
           <button
@@ -99,7 +99,7 @@ function TabBar({ tab, onTab, visits }: { tab: Tab; onTab: (t: Tab) => void; vis
             className="tab"
             onClick={() => onTab(t.id)}
           >
-            <span className="tab-icon font-display font-bold" aria-hidden="true">{t.icon}</span>
+            <span className="tab-icon font-display text-lg" aria-hidden="true">{t.icon}</span>
             <span>
               {t.label}
               {t.badge && <span className="ml-1 font-normal text-ink/70 tabular-nums">{t.badge}</span>}
@@ -140,9 +140,9 @@ function useSheetInsets() {
 
 function Legend() {
   return (
-    <div className="pointer-events-none absolute right-3 bottom-3 flex flex-col gap-1 rounded-lg border border-ink/15 bg-paper/90 px-2.5 py-1.5 text-[11px] text-ink/75">
+    <div className="pointer-events-none absolute right-3 bottom-3 flex flex-col gap-1 rounded-xl border-2 border-indigo bg-paper px-2.5 py-1.5 text-[11px] font-semibold text-ink/80 shadow-[3px_3px_0_var(--color-indigo)]">
       <span className="flex items-center gap-1.5"><i className="inline-block size-2.5 rounded-full bg-visited" /> Visited</span>
-      <span className="flex items-center gap-1.5"><i className="inline-block size-2.5 rounded-full bg-visited ring-2 ring-gold ring-offset-1 ring-offset-paper" /> Photo verified</span>
+      <span className="flex items-center gap-1.5"><i className="inline-block size-2.5 rounded-full bg-visited ring-2 ring-marigold ring-offset-1 ring-offset-paper" /> Photo verified</span>
       <span className="flex items-center gap-1.5"><i className="inline-block size-2.5 rounded-full bg-unvisited" /> Not yet</span>
       <a
         href="https://github.com/datameet/maps"

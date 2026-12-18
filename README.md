@@ -14,6 +14,10 @@ and prove each visit with a photo. Mobile-first, works offline, and keeps everyt
   Recreate each one with your own photo to fill your wallet. Photos are shared both ways with the map.
 - **Backup & restore**: export everything (visits and photos) as a `.zip`, and import it with *merge* or *replace*.
 - **Offline**: installable PWA. After the first load, the app, map and fonts are all cached.
+- **Look**: inspired by Indian truck art, with stacked bands of dots, diamonds, zigzags and lotuses, hot pink,
+  purple and turmeric panels, and a bandhani header. Headings are set in Rozha One and the interface in Anek Latin.
+  All patterns are inline SVGs drawn for this app (see the `--band-*` variables in `src/index.css`), and every
+  colour pairing meets WCAG AA.
 
 ## Getting started
 

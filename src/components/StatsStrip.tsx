@@ -40,7 +40,7 @@ export function StatsStrip({ places, visits, filter, onFilter }: Props) {
   };
 
   return (
-    <div ref={wrapRef} className="relative z-30 border-b border-ink/15 bg-paper-deep/60">
+    <div ref={wrapRef} className="theme-turmeric teeth-bottom relative z-30 border-y-2 border-[#1a0b2e]">
       <button
         type="button"
         aria-expanded={open}
@@ -49,10 +49,10 @@ export function StatsStrip({ places, visits, filter, onFilter }: Props) {
         className="flex w-full items-center gap-3 px-4 py-2 text-left"
       >
         <span className="min-w-0 flex-1" aria-live="polite">
-          <span className="block font-display text-[15px] leading-snug font-semibold text-ink">{s.headline}</span>
-          <span className="block text-[12.5px] text-ink/70">{s.detail}</span>
+          <span className="block font-display text-[16px] leading-snug text-ink">{s.headline}</span>
+          <span className="block text-[12.5px] font-medium text-ink/80">{s.detail}</span>
         </span>
-        <span className="flex shrink-0 items-center gap-1 text-[12px] font-semibold text-ink/70">
+        <span className="flex shrink-0 items-center gap-1 rounded-full bg-indigo px-2.5 py-1 text-[12px] font-bold text-white">
           Details
           <svg viewBox="0 0 12 12" className={`size-3 transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true">
             <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
@@ -63,7 +63,7 @@ export function StatsStrip({ places, visits, filter, onFilter }: Props) {
       {open && (
         <div
           id={panelId}
-          className="sheet absolute inset-x-0 top-full max-h-[60dvh] overflow-y-auto border-b border-ink/20 bg-paper px-4 pt-3 pb-4 shadow-lg md:right-auto md:left-3 md:mt-2 md:w-[380px] md:rounded-2xl md:border"
+          className="theme-light stripe-top sheet absolute inset-x-0 top-full mt-[9px] max-h-[60dvh] overflow-y-auto border-b border-ink/20 bg-paper px-4 pt-4 pb-4 shadow-lg md:right-auto md:left-3 md:mt-3 md:w-[380px] md:rounded-2xl md:border"
         >
           <p className="eyebrow mb-2">{s.breakdownTitle}</p>
           <ul className="space-y-1">
