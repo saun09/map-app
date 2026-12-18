@@ -15,7 +15,7 @@ export function FilterBar({ filter, places, visits, onChange }: Props) {
   const activeCatDef = CATEGORIES.find((c) => c.id === activeCat);
 
   return (
-    <nav aria-label="Filter places" className="border-b border-ink/15 bg-paper">
+    <nav aria-label="Filter places" className="theme-night">
       <div className="scroll-x flex gap-1.5 px-3 pt-2.5 pb-2" role="toolbar" aria-label="Categories">
         <button
           type="button"

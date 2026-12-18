@@ -27,7 +27,7 @@ export function NoteCard({ note, visit, onShowOnMap }: Props) {
     status === 'completed' ? 'Completed' : status === 'visited' ? 'Visited. Add your photo to complete it' : 'Not visited yet';
 
   return (
-    <article aria-labelledby={`note-${note.value}`} className="note-item">
+    <article aria-labelledby={`note-${note.value}`} className="note-item theme-light">
       {inputs}
       <div
         className={`note-card ${inColor ? '' : 'note-card--grey'} ${status === 'completed' ? 'note-card--done' : ''}`}

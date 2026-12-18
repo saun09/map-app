@@ -21,18 +21,19 @@ export function NotesPage({ visits, onShowOnMap }: Props) {
   }, [c.allDone]);
 
   return (
-    <div className="h-full overflow-y-auto">
-      <div className="mx-auto max-w-5xl px-4 pt-4 pb-8">
+    <div className="theme-night h-full overflow-y-auto">
+      <div className="mx-auto max-w-5xl px-4 pt-6 pb-8">
         <p className="eyebrow">The collection</p>
-        <h2 className="font-display text-[1.9rem] leading-[1.05] font-semibold text-ink">Notes from the road</h2>
+        <h2 className="font-display text-[2.1rem] leading-[1.05] text-ink">Notes from the <span className="text-gold">road</span></h2>
         <p className="mt-1.5 max-w-prose text-[14.5px] leading-relaxed text-ink/75">
           The back of every rupee note shows a monument. Visit each one, take your own photo of it, and fill your wallet.
         </p>
+        <div className="lotus-band mt-4 -mx-4 sm:mx-0 sm:rounded-lg sm:border-x-2 md:hidden" aria-hidden="true" />
 
-        <section aria-label="Collection progress" className={`mt-4 rounded-2xl border p-4 ${c.allDone ? 'wallet-full' : 'border-ink/15 bg-land'}`}>
+        <section aria-label="Collection progress" className={`theme-turmeric mt-4 rounded-2xl border-[3px] border-[#1a0b2e] p-4 shadow-[4px_4px_0_#1a0b2e] ${c.allDone ? 'wallet-full' : ''}`}>
           <div className="flex items-end justify-between gap-3">
             <div aria-live="polite">
-              <p className="font-display text-xl leading-tight font-semibold text-ink">
+              <p className="font-display text-xl leading-tight text-ink">
                 {c.completed} of {c.total} notes completed
               </p>
               <p className="text-[13px] text-ink/70">
@@ -41,7 +42,7 @@ export function NotesPage({ visits, onShowOnMap }: Props) {
             </div>
             <div className="shrink-0 text-right">
               <p className="eyebrow">Wallet value</p>
-              <p className="font-display text-2xl leading-none font-semibold whitespace-nowrap text-gold tabular-nums">{inr(c.walletValue)}</p>
+              <p className="font-display text-[1.7rem] leading-none whitespace-nowrap text-gold tabular-nums">{inr(c.walletValue)}</p>
               <p className="text-[11.5px] text-ink/70 tabular-nums">of {inr(c.maxValue)}</p>
             </div>
           </div>
@@ -49,7 +50,7 @@ export function NotesPage({ visits, onShowOnMap }: Props) {
             <ProgressBar tally={{ done: c.completed, total: c.total }} label="Notes completed" />
           </div>
           {c.allDone && (
-            <p className="mt-3 flex items-center gap-2 font-display text-[15px] font-semibold text-gold">
+            <p className="mt-3 flex items-center gap-2 font-display text-[16px] text-gold">
               <span aria-hidden="true">🏆</span> Collection complete: all six monuments, recreated by you.
             </p>
           )}
@@ -72,7 +73,7 @@ export function NotesPage({ visits, onShowOnMap }: Props) {
   );
 }
 
-const CONFETTI_COLORS = ['#8b5a3a', '#c3c548', '#4cb3d4', '#b3a5d9', '#f2be35', '#9a978f', '#2b7448', '#a9471f'];
+const CONFETTI_COLORS = ['#ffb300', '#ff3d8b', '#00a3a3', '#22c55e', '#c2185b', '#ffc93c', '#7c4dff', '#ff7043'];
 
 function Confetti({ onDone }: { onDone: () => void }) {
   useEffect(() => {

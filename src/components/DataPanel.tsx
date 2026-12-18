@@ -147,7 +147,7 @@ export function DataPanel({ open, onClose }: { open: boolean; onClose: () => voi
         <div className="flex items-start justify-between gap-3">
           <div>
             <p className="eyebrow">Your travel journal</p>
-            <h2 id="data-title" tabIndex={-1} autoFocus className="font-display text-2xl leading-tight font-semibold text-ink outline-none">Backup & data</h2>
+            <h2 id="data-title" tabIndex={-1} autoFocus className="font-display text-[1.7rem] leading-tight text-ink outline-none">Backup & data</h2>
           </div>
           <button type="button" className="icon-btn -mr-2" onClick={onClose} aria-label="Close">✕</button>
         </div>
@@ -158,9 +158,9 @@ export function DataPanel({ open, onClose }: { open: boolean; onClose: () => voi
         </p>
 
         <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
-          <div className="rounded-lg bg-land p-2"><dd className="font-display text-lg font-semibold">{counts.visits}</dd><dt className="text-[11px] text-ink/70">visits</dt></div>
-          <div className="rounded-lg bg-land p-2"><dd className="font-display text-lg font-semibold">{counts.photos}</dd><dt className="text-[11px] text-ink/70">photos</dt></div>
-          <div className="rounded-lg bg-land p-2"><dd className="font-display text-lg font-semibold">{usage.used != null ? fmtBytes(usage.used) : '–'}</dd><dt className="text-[11px] text-ink/70">used on device</dt></div>
+          <div className="rounded-lg bg-land p-2"><dd className="font-display text-xl">{counts.visits}</dd><dt className="text-[11px] text-ink/70">visits</dt></div>
+          <div className="rounded-lg bg-land p-2"><dd className="font-display text-xl">{counts.photos}</dd><dt className="text-[11px] text-ink/70">photos</dt></div>
+          <div className="rounded-lg bg-land p-2"><dd className="font-display text-xl">{usage.used != null ? fmtBytes(usage.used) : '–'}</dd><dt className="text-[11px] text-ink/70">used on device</dt></div>
         </dl>
 
         <p className={`mt-3 text-[13px] ${due ? 'font-semibold text-accent' : 'text-ink/70'}`}>

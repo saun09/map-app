@@ -41,8 +41,8 @@ export function PlaceSheet({ place, visit, onClose, sheetRef, onOpenNotes }: Pro
     <section
       ref={sheetRef}
       aria-labelledby={`sheet-${place.id}`}
-      className="sheet absolute inset-x-0 bottom-0 z-20 flex max-h-[72%] flex-col rounded-t-3xl border-t border-ink/20 bg-paper shadow-[0_-12px_40px_-12px_rgb(42_32_25/0.35)]
-                 md:inset-y-3 md:right-3 md:left-auto md:max-h-none md:w-[380px] md:rounded-3xl md:border"
+      className="sheet stripe-top absolute inset-x-0 bottom-0 z-20 flex max-h-[72%] flex-col rounded-t-3xl bg-paper shadow-[0_-12px_40px_-12px_rgb(30_14_75/0.55)]
+                 md:inset-y-3 md:right-3 md:left-auto md:max-h-none md:w-[380px] md:rounded-3xl md:border-2 md:border-indigo md:shadow-[5px_5px_0_var(--color-indigo)]"
     >
       <div className="mx-auto mt-2 h-1 w-10 shrink-0 rounded-full bg-ink/20 md:hidden" aria-hidden="true" />
       <div className="flex items-start justify-between gap-3 px-5 pt-3">
@@ -54,7 +54,7 @@ export function PlaceSheet({ place, visit, onClose, sheetRef, onOpenNotes }: Pro
             id={`sheet-${place.id}`}
             ref={headingRef}
             tabIndex={-1}
-            className="font-display text-[1.6rem] leading-[1.1] font-semibold text-ink outline-none"
+            className="font-display text-[1.75rem] leading-[1.1] text-ink outline-none"
           >
             {place.name}
           </h2>
@@ -73,7 +73,7 @@ export function PlaceSheet({ place, visit, onClose, sheetRef, onOpenNotes }: Pro
         </ul>
         {note && (
           <button type="button" onClick={onOpenNotes} className="mt-2 flex w-full items-center gap-2 rounded-lg border border-gold/40 bg-gold/5 px-3 py-2 text-left text-[13px] text-ink hover:bg-gold/10">
-            <span className="font-display text-base font-bold text-gold">₹{note.value}</span>
+            <span className="font-display text-lg text-gold">₹{note.value}</span>
             <span className="flex-1">
               On the back of the ₹{note.value} note.{' '}
               {visit?.photoId ? 'Your photo completes it in the collection.' : 'Add a photo to complete it in your collection.'}
@@ -103,11 +103,11 @@ export function PlaceSheet({ place, visit, onClose, sheetRef, onOpenNotes }: Pro
             role="switch"
             aria-checked={visited}
             onClick={toggle}
-            className={`mt-4 flex w-full items-center justify-between rounded-xl border px-4 py-3 text-left transition-colors ${
-              visited ? 'border-visited bg-visited text-white' : 'border-ink/25 bg-land text-ink hover:border-ink/50'
+            className={`mt-4 flex w-full items-center justify-between rounded-xl border-2 px-4 py-3 text-left transition-colors ${
+              visited ? 'border-visited bg-visited text-white' : 'border-ink/20 bg-land text-ink hover:border-ink/50'
             }`}
           >
-            <span className="font-semibold">{visited ? 'Visited' : 'Mark as visited'}</span>
+            <span className="font-bold">{visited ? 'Visited' : 'Mark as visited'}</span>
             <span className={`relative h-6 w-11 rounded-full transition-colors ${visited ? 'bg-white/30' : 'bg-ink/15'}`} aria-hidden="true">
               <span className={`absolute top-0.5 size-5 rounded-full bg-white shadow transition-[left] ${visited ? 'left-[22px]' : 'left-0.5'}`} />
             </span>
@@ -199,7 +199,7 @@ function PhotoProof({ place, visit, onRemove }: { place: Place; visit?: Visit; o
             <span aria-hidden="true">✓</span> Verified
           </span>
           <figcaption className="mt-2 flex items-center justify-between gap-2">
-            <span className="font-display text-sm text-ink/70 italic">
+            <span className="text-sm font-semibold text-ink/75">
               {visit?.visitedOn ? new Date(visit.visitedOn + 'T00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : place.name}
             </span>
             <span className="flex gap-1">
@@ -209,8 +209,8 @@ function PhotoProof({ place, visit, onRemove }: { place: Place; visit?: Visit; o
           </figcaption>
         </figure>
       ) : (
-        <div className="relative mt-4 rounded-2xl border-2 border-dashed border-ink/25 p-4 text-center">
-          <p className="font-display text-lg font-semibold text-ink">Prove it with a photo</p>
+        <div className="relative mt-4 rounded-2xl border-2 border-dashed border-accent/50 bg-paper-deep/50 p-4 text-center">
+          <p className="font-display text-xl text-ink">Prove it with a photo</p>
           <p className="mt-0.5 text-sm text-ink/70">
             {visit ? 'Add a photo to earn the Verified stamp.' : 'Adding a photo also marks this place visited.'}
           </p>
