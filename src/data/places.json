@@ -1,0 +1,1443 @@
+[
+ {
+  "id": "morgaon",
+  "name": "Mayureshwar, Morgaon",
+  "state": "Maharashtra",
+  "lat": 18.2781,
+  "lng": 74.3175,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "The first and foremost of the Ashtavinayak shrines, where pilgrims traditionally begin and end the circuit."
+ },
+ {
+  "id": "siddhatek",
+  "name": "Siddhivinayak, Siddhatek",
+  "state": "Maharashtra",
+  "lat": 18.4444,
+  "lng": 74.7264,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "Ashtavinayak shrine on the banks of the Bhima, known for its right-trunked Ganesha."
+ },
+ {
+  "id": "pali",
+  "name": "Ballaleshwar, Pali",
+  "state": "Maharashtra",
+  "lat": 18.5356,
+  "lng": 73.2241,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "The only Ashtavinayak Ganesha named after a devotee, Ballal."
+ },
+ {
+  "id": "mahad",
+  "name": "Varadvinayak, Mahad",
+  "state": "Maharashtra",
+  "lat": 18.8105,
+  "lng": 73.3013,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "Ashtavinayak shrine near Khopoli with a lamp said to have burned continuously for over a century."
+ },
+ {
+  "id": "theur",
+  "name": "Chintamani, Theur",
+  "state": "Maharashtra",
+  "lat": 18.5238,
+  "lng": 74.0463,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "Ashtavinayak shrine near Pune, associated with the Peshwa Madhavrao I."
+ },
+ {
+  "id": "lenyadri",
+  "name": "Girijatmaj, Lenyadri",
+  "state": "Maharashtra",
+  "lat": 19.2428,
+  "lng": 73.8856,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "The only Ashtavinayak shrine inside a Buddhist rock-cut cave, reached by a climb of about 300 steps."
+ },
+ {
+  "id": "ozar",
+  "name": "Vighneshwar, Ozar",
+  "state": "Maharashtra",
+  "lat": 19.1881,
+  "lng": 73.9596,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "Ashtavinayak shrine on the Kukadi river, with a gilded dome and spire."
+ },
+ {
+  "id": "ranjangaon",
+  "name": "Mahaganapati, Ranjangaon",
+  "state": "Maharashtra",
+  "lat": 18.7536,
+  "lng": 74.2446,
+  "category": "temples",
+  "subcategories": [
+   "temples/ashtavinayak"
+  ],
+  "blurb": "Ashtavinayak shrine where Ganesha is worshipped as Mahaganapati, the most powerful form."
+ },
+ {
+  "id": "somnath",
+  "name": "Somnath",
+  "state": "Gujarat",
+  "lat": 20.888,
+  "lng": 70.4014,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Traditionally the first of the twelve Jyotirlingas, on the Saurashtra coast; rebuilt many times through history."
+ },
+ {
+  "id": "srisailam",
+  "name": "Mallikarjuna, Srisailam",
+  "state": "Andhra Pradesh",
+  "lat": 16.0742,
+  "lng": 78.8681,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "A Jyotirlinga and Shakti Peetha in the Nallamala hills above the Krishna river."
+ },
+ {
+  "id": "mahakaleshwar",
+  "name": "Mahakaleshwar, Ujjain",
+  "state": "Madhya Pradesh",
+  "lat": 23.1828,
+  "lng": 75.7683,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Jyotirlinga in Ujjain famous for its dawn Bhasma Aarti; the lingam faces south."
+ },
+ {
+  "id": "omkareshwar",
+  "name": "Omkareshwar",
+  "state": "Madhya Pradesh",
+  "lat": 22.2456,
+  "lng": 76.1511,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Jyotirlinga on an Om-shaped island in the Narmada."
+ },
+ {
+  "id": "kedarnath",
+  "name": "Kedarnath",
+  "state": "Uttarakhand",
+  "lat": 30.7352,
+  "lng": 79.0669,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga",
+   "temples/char-dham"
+  ],
+  "blurb": "High Himalayan shrine at about 3,580 m: both a Jyotirlinga and one of the Chota Char Dham. Open roughly May to November."
+ },
+ {
+  "id": "bhimashankar",
+  "name": "Bhimashankar (Pune)",
+  "state": "Maharashtra",
+  "lat": 19.072,
+  "lng": 73.536,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/bhimashankar",
+  "blurb": "Jyotirlinga in the Sahyadri forests, source of the Bhima river. Another claimed site is in Kamrup, Assam."
+ },
+ {
+  "id": "bhimashankar-assam",
+  "name": "Bhimashankar (Kamrup)",
+  "state": "Assam",
+  "lat": 26.0971,
+  "lng": 91.6961,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/bhimashankar",
+  "blurb": "Hill shrine near Guwahati that is claimed as the Bhimashankar Jyotirlinga. The more widely accepted site is near Pune."
+ },
+ {
+  "id": "kashi-vishwanath",
+  "name": "Kashi Vishwanath, Varanasi",
+  "state": "Uttar Pradesh",
+  "lat": 25.3108,
+  "lng": 83.0106,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Jyotirlinga on the western ghats of the Ganga in Varanasi."
+ },
+ {
+  "id": "trimbakeshwar",
+  "name": "Trimbakeshwar",
+  "state": "Maharashtra",
+  "lat": 19.9322,
+  "lng": 73.5308,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Jyotirlinga near the source of the Godavari, unusual for its three-faced lingam."
+ },
+ {
+  "id": "baidyanath",
+  "name": "Baidyanath, Deoghar",
+  "state": "Jharkhand",
+  "lat": 24.4925,
+  "lng": 86.7,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/vaidyanath",
+  "blurb": "Deoghar's Jyotirlinga and the destination of the Shravani Mela kanwar pilgrimage. Parli in Maharashtra is also claimed as Vaidyanath."
+ },
+ {
+  "id": "parli-vaijnath",
+  "name": "Vaijnath, Parli",
+  "state": "Maharashtra",
+  "lat": 18.8428,
+  "lng": 76.5354,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/vaidyanath",
+  "blurb": "Temple in Beed district claimed as the Vaidyanath Jyotirlinga; Deoghar is the other main claimant."
+ },
+ {
+  "id": "nageshwar",
+  "name": "Nageshwar, Dwarka",
+  "state": "Gujarat",
+  "lat": 22.3359,
+  "lng": 69.0869,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/nageshwar",
+  "blurb": "Temple near Dwarka claimed as the Nageshwar Jyotirlinga, known for its large seated Shiva statue. Aundha and Jageshwar are also claimed."
+ },
+ {
+  "id": "aundha-nagnath",
+  "name": "Aundha Nagnath",
+  "state": "Maharashtra",
+  "lat": 19.5371,
+  "lng": 77.0415,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/nageshwar",
+  "blurb": "Hemadpanti-style stone temple in Hingoli district claimed as the Nageshwar Jyotirlinga."
+ },
+ {
+  "id": "jageshwar",
+  "name": "Jageshwar",
+  "state": "Uttarakhand",
+  "lat": 29.6373,
+  "lng": 79.8547,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "countsAs": "jyotirlinga/nageshwar",
+  "blurb": "A cluster of over 100 stone temples in a deodar forest in Kumaon; one of the claimed Nageshwar sites."
+ },
+ {
+  "id": "rameswaram",
+  "name": "Ramanathaswamy, Rameswaram",
+  "state": "Tamil Nadu",
+  "lat": 9.2881,
+  "lng": 79.3173,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "Jyotirlinga on Pamban Island, known for having one of the longest temple corridors in India."
+ },
+ {
+  "id": "grishneshwar",
+  "name": "Grishneshwar",
+  "state": "Maharashtra",
+  "lat": 20.025,
+  "lng": 75.1699,
+  "category": "temples",
+  "subcategories": [
+   "temples/jyotirlinga"
+  ],
+  "blurb": "The twelfth Jyotirlinga, a short walk from the Ellora Caves."
+ },
+ {
+  "id": "yamunotri",
+  "name": "Yamunotri",
+  "state": "Uttarakhand",
+  "lat": 31.0167,
+  "lng": 78.45,
+  "category": "temples",
+  "subcategories": [
+   "temples/char-dham"
+  ],
+  "blurb": "The first of the Chota Char Dham, near the source of the Yamuna."
+ },
+ {
+  "id": "gangotri",
+  "name": "Gangotri",
+  "state": "Uttarakhand",
+  "lat": 30.994,
+  "lng": 78.941,
+  "category": "temples",
+  "subcategories": [
+   "temples/char-dham"
+  ],
+  "blurb": "Chota Char Dham shrine to the goddess Ganga; the glacier source lies further up at Gaumukh."
+ },
+ {
+  "id": "badrinath",
+  "name": "Badrinath",
+  "state": "Uttarakhand",
+  "lat": 30.7447,
+  "lng": 79.4912,
+  "category": "temples",
+  "subcategories": [
+   "temples/char-dham"
+  ],
+  "blurb": "Chota Char Dham shrine to Vishnu, between the Nar and Narayan ranges on the Alaknanda."
+ },
+ {
+  "id": "golden-temple",
+  "name": "Golden Temple, Amritsar",
+  "state": "Punjab",
+  "lat": 31.62,
+  "lng": 74.8764,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Harmandir Sahib, the holiest gurdwara of Sikhism, with a langar that serves free meals to tens of thousands daily."
+ },
+ {
+  "id": "meenakshi",
+  "name": "Meenakshi Amman, Madurai",
+  "state": "Tamil Nadu",
+  "lat": 9.9197,
+  "lng": 78.1194,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Madurai's great temple to Meenakshi and Sundareswarar, ringed by towering painted gopurams."
+ },
+ {
+  "id": "tirumala",
+  "name": "Venkateswara, Tirumala",
+  "state": "Andhra Pradesh",
+  "lat": 13.6832,
+  "lng": 79.3472,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Hilltop temple to Lord Venkateswara and one of the most visited pilgrimage sites in the world."
+ },
+ {
+  "id": "jagannath",
+  "name": "Jagannath, Puri",
+  "state": "Odisha",
+  "lat": 19.8047,
+  "lng": 85.8183,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Home of the annual Rath Yatra chariot festival."
+ },
+ {
+  "id": "vaishno-devi",
+  "name": "Vaishno Devi",
+  "state": "Jammu & Kashmir",
+  "lat": 33.0299,
+  "lng": 74.9482,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Cave shrine in the Trikuta hills, reached by a trek of about 12 km from Katra."
+ },
+ {
+  "id": "padmanabhaswamy",
+  "name": "Padmanabhaswamy, Thiruvananthapuram",
+  "state": "Kerala",
+  "lat": 8.4828,
+  "lng": 76.9436,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Temple to Vishnu reclining on the serpent Ananta, in the heart of Thiruvananthapuram."
+ },
+ {
+  "id": "brihadeeswara",
+  "name": "Brihadeeswara, Thanjavur",
+  "state": "Tamil Nadu",
+  "lat": 10.7828,
+  "lng": 79.1317,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous",
+   "heritage/unesco"
+  ],
+  "blurb": "The Chola emperor Rajaraja I's granite masterpiece, completed in 1010 CE. Part of the \"Great Living Chola Temples\" UNESCO site."
+ },
+ {
+  "id": "kamakhya",
+  "name": "Kamakhya, Guwahati",
+  "state": "Assam",
+  "lat": 26.1664,
+  "lng": 91.7055,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "A major Shakti Peetha on Nilachal Hill, centre of the Ambubachi Mela."
+ },
+ {
+  "id": "shirdi",
+  "name": "Sai Baba Samadhi Mandir, Shirdi",
+  "state": "Maharashtra",
+  "lat": 19.7662,
+  "lng": 74.477,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "The samadhi shrine of Sai Baba of Shirdi."
+ },
+ {
+  "id": "sabarimala",
+  "name": "Sabarimala",
+  "state": "Kerala",
+  "lat": 9.4375,
+  "lng": 77.0805,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Forest hill shrine to Ayyappa, visited during the Mandala season after a 41-day vow."
+ },
+ {
+  "id": "dilwara",
+  "name": "Dilwara Temples, Mount Abu",
+  "state": "Rajasthan",
+  "lat": 24.6093,
+  "lng": 72.7231,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Jain temples renowned for astonishingly fine white-marble carving."
+ },
+ {
+  "id": "siddhivinayak-mumbai",
+  "name": "Siddhivinayak, Mumbai",
+  "state": "Maharashtra",
+  "lat": 19.0169,
+  "lng": 72.8304,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Mumbai's best-known Ganesha temple, in Prabhadevi."
+ },
+ {
+  "id": "akshardham-delhi",
+  "name": "Swaminarayan Akshardham, Delhi",
+  "state": "Delhi",
+  "lat": 28.6125,
+  "lng": 77.2772,
+  "category": "temples",
+  "subcategories": [
+   "temples/famous"
+  ],
+  "blurb": "Vast modern temple complex of carved pink sandstone and marble on the Yamuna floodplain."
+ },
+ {
+  "id": "palolem",
+  "name": "Palolem Beach",
+  "state": "Goa",
+  "lat": 15.0093,
+  "lng": 74.0242,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/west-coast"
+  ],
+  "blurb": "Crescent-shaped beach in South Goa, fringed with palms."
+ },
+ {
+  "id": "calangute",
+  "name": "Calangute Beach",
+  "state": "Goa",
+  "lat": 15.5417,
+  "lng": 73.7619,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/west-coast"
+  ],
+  "blurb": "One of North Goa's busiest beaches."
+ },
+ {
+  "id": "om-beach",
+  "name": "Om Beach, Gokarna",
+  "state": "Karnataka",
+  "lat": 14.5191,
+  "lng": 74.3254,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/west-coast"
+  ],
+  "blurb": "Gokarna beach shaped like the Om symbol."
+ },
+ {
+  "id": "tarkarli",
+  "name": "Tarkarli",
+  "state": "Maharashtra",
+  "lat": 16.0147,
+  "lng": 73.4895,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/west-coast"
+  ],
+  "blurb": "Konkan beach known for clear water, snorkelling and views of Sindhudurg fort."
+ },
+ {
+  "id": "ganpatipule",
+  "name": "Ganpatipule",
+  "state": "Maharashtra",
+  "lat": 17.1448,
+  "lng": 73.2666,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/west-coast"
+  ],
+  "blurb": "Konkan beach village with a seaside Ganesha temple."
+ },
+ {
+  "id": "varkala",
+  "name": "Varkala Beach",
+  "state": "Kerala",
+  "lat": 8.7333,
+  "lng": 76.7053,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/kerala"
+  ],
+  "blurb": "Beach beneath dramatic laterite cliffs."
+ },
+ {
+  "id": "kovalam",
+  "name": "Kovalam Beach",
+  "state": "Kerala",
+  "lat": 8.4004,
+  "lng": 76.9787,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/kerala"
+  ],
+  "blurb": "Trio of crescent beaches near Thiruvananthapuram, with a lighthouse."
+ },
+ {
+  "id": "marari",
+  "name": "Marari Beach",
+  "state": "Kerala",
+  "lat": 9.6032,
+  "lng": 76.298,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/kerala"
+  ],
+  "blurb": "Quiet fishing-village beach north of Alappuzha."
+ },
+ {
+  "id": "marina",
+  "name": "Marina Beach, Chennai",
+  "state": "Tamil Nadu",
+  "lat": 13.0542,
+  "lng": 80.2837,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/east-coast"
+  ],
+  "blurb": "One of the longest urban beaches in the world."
+ },
+ {
+  "id": "rk-beach",
+  "name": "RK Beach, Visakhapatnam",
+  "state": "Andhra Pradesh",
+  "lat": 17.7142,
+  "lng": 83.3236,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/east-coast"
+  ],
+  "blurb": "Visakhapatnam's main seafront."
+ },
+ {
+  "id": "gopalpur",
+  "name": "Gopalpur Beach",
+  "state": "Odisha",
+  "lat": 19.2563,
+  "lng": 84.9082,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/east-coast"
+  ],
+  "blurb": "Old port town turned quiet beach retreat on the Bay of Bengal."
+ },
+ {
+  "id": "promenade",
+  "name": "Promenade Beach, Puducherry",
+  "state": "Puducherry",
+  "lat": 11.9325,
+  "lng": 79.8358,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/east-coast"
+  ],
+  "blurb": "Rocky seafront of Puducherry's French Quarter."
+ },
+ {
+  "id": "radhanagar",
+  "name": "Radhanagar Beach, Swaraj Dweep",
+  "state": "Andaman & Nicobar",
+  "lat": 11.982,
+  "lng": 92.964,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/islands"
+  ],
+  "blurb": "Long white-sand beach on Swaraj Dweep (Havelock Island)."
+ },
+ {
+  "id": "agatti",
+  "name": "Agatti",
+  "state": "Lakshadweep",
+  "lat": 10.8476,
+  "lng": 72.1888,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/islands"
+  ],
+  "blurb": "The Lakshadweep island with the territory's airstrip, ringed by a lagoon."
+ },
+ {
+  "id": "bangaram",
+  "name": "Bangaram",
+  "state": "Lakshadweep",
+  "lat": 10.9404,
+  "lng": 72.2872,
+  "category": "beaches",
+  "subcategories": [
+   "beaches/islands"
+  ],
+  "blurb": "Tear-drop island in the Lakshadweep lagoons."
+ },
+ {
+  "id": "amber",
+  "name": "Amer Fort",
+  "state": "Rajasthan",
+  "lat": 26.9859,
+  "lng": 75.8507,
+  "category": "forts",
+  "subcategories": [
+   "forts/rajasthan",
+   "heritage/unesco"
+  ],
+  "blurb": "Hilltop palace-fort above Maota Lake; one of the UNESCO Hill Forts of Rajasthan."
+ },
+ {
+  "id": "mehrangarh",
+  "name": "Mehrangarh, Jodhpur",
+  "state": "Rajasthan",
+  "lat": 26.2981,
+  "lng": 73.0189,
+  "category": "forts",
+  "subcategories": [
+   "forts/rajasthan"
+  ],
+  "blurb": "Massive fort on a rocky outcrop above Jodhpur's blue city."
+ },
+ {
+  "id": "chittorgarh",
+  "name": "Chittorgarh Fort",
+  "state": "Rajasthan",
+  "lat": 24.8817,
+  "lng": 74.6467,
+  "category": "forts",
+  "subcategories": [
+   "forts/rajasthan",
+   "heritage/unesco"
+  ],
+  "blurb": "One of the largest forts in India, famous for tales of Rajput valour; a UNESCO Hill Fort of Rajasthan."
+ },
+ {
+  "id": "kumbhalgarh",
+  "name": "Kumbhalgarh",
+  "state": "Rajasthan",
+  "lat": 25.1489,
+  "lng": 73.5803,
+  "category": "forts",
+  "subcategories": [
+   "forts/rajasthan",
+   "heritage/unesco"
+  ],
+  "blurb": "Fort whose walls run for some 36 km; a UNESCO Hill Fort of Rajasthan."
+ },
+ {
+  "id": "jaisalmer",
+  "name": "Jaisalmer Fort",
+  "state": "Rajasthan",
+  "lat": 26.9127,
+  "lng": 70.9126,
+  "category": "forts",
+  "subcategories": [
+   "forts/rajasthan",
+   "heritage/unesco"
+  ],
+  "blurb": "The \"Golden Fort\", a living fort still home to residents; a UNESCO Hill Fort of Rajasthan."
+ },
+ {
+  "id": "raigad",
+  "name": "Raigad Fort",
+  "state": "Maharashtra",
+  "lat": 18.2335,
+  "lng": 73.4406,
+  "category": "forts",
+  "subcategories": [
+   "forts/maratha",
+   "heritage/unesco"
+  ],
+  "blurb": "Chhatrapati Shivaji Maharaj's capital, where he was crowned in 1674."
+ },
+ {
+  "id": "sinhagad",
+  "name": "Sinhagad",
+  "state": "Maharashtra",
+  "lat": 18.3657,
+  "lng": 73.7553,
+  "category": "forts",
+  "subcategories": [
+   "forts/maratha"
+  ],
+  "blurb": "Hill fort near Pune, site of Tanaji Malusare's legendary 1670 assault."
+ },
+ {
+  "id": "pratapgad",
+  "name": "Pratapgad",
+  "state": "Maharashtra",
+  "lat": 17.9362,
+  "lng": 73.5776,
+  "category": "forts",
+  "subcategories": [
+   "forts/maratha",
+   "heritage/unesco"
+  ],
+  "blurb": "Fort near Mahabaleshwar, site of the 1659 battle between Shivaji and Afzal Khan."
+ },
+ {
+  "id": "shivneri",
+  "name": "Shivneri Fort",
+  "state": "Maharashtra",
+  "lat": 19.1984,
+  "lng": 73.8596,
+  "category": "forts",
+  "subcategories": [
+   "forts/maratha",
+   "heritage/unesco"
+  ],
+  "blurb": "Birthplace of Chhatrapati Shivaji Maharaj."
+ },
+ {
+  "id": "sindhudurg",
+  "name": "Sindhudurg Fort",
+  "state": "Maharashtra",
+  "lat": 16.0428,
+  "lng": 73.4601,
+  "category": "forts",
+  "subcategories": [
+   "forts/maratha",
+   "heritage/unesco"
+  ],
+  "blurb": "Sea fort on an island off Malvan, built under Shivaji."
+ },
+ {
+  "id": "red-fort",
+  "name": "Red Fort",
+  "state": "Delhi",
+  "lat": 28.6558,
+  "lng": 77.2408,
+  "category": "forts",
+  "subcategories": [
+   "forts/mughal",
+   "heritage/unesco"
+  ],
+  "blurb": "Shah Jahan's red sandstone fort-palace in Delhi, where the Prime Minister speaks on Independence Day."
+ },
+ {
+  "id": "agra-fort",
+  "name": "Agra Fort",
+  "state": "Uttar Pradesh",
+  "lat": 27.1795,
+  "lng": 78.0211,
+  "category": "forts",
+  "subcategories": [
+   "forts/mughal",
+   "heritage/unesco"
+  ],
+  "blurb": "Mughal fort on the Yamuna, within sight of the Taj Mahal."
+ },
+ {
+  "id": "fatehpur-sikri",
+  "name": "Fatehpur Sikri",
+  "state": "Uttar Pradesh",
+  "lat": 27.091,
+  "lng": 77.661,
+  "category": "forts",
+  "subcategories": [
+   "forts/mughal",
+   "heritage/unesco"
+  ],
+  "blurb": "Akbar's short-lived red sandstone capital, with the Buland Darwaza."
+ },
+ {
+  "id": "golconda",
+  "name": "Golconda Fort",
+  "state": "Telangana",
+  "lat": 17.3831,
+  "lng": 78.4011,
+  "category": "forts",
+  "subcategories": [
+   "forts/deccan"
+  ],
+  "blurb": "Qutb Shahi fort on a granite hill, famous for its acoustics and diamond trade."
+ },
+ {
+  "id": "daulatabad",
+  "name": "Daulatabad Fort",
+  "state": "Maharashtra",
+  "lat": 19.9427,
+  "lng": 75.2132,
+  "category": "forts",
+  "subcategories": [
+   "forts/deccan"
+  ],
+  "blurb": "Hill fort once called Devagiri, briefly Muhammad bin Tughluq's capital."
+ },
+ {
+  "id": "bidar",
+  "name": "Bidar Fort",
+  "state": "Karnataka",
+  "lat": 17.9244,
+  "lng": 77.5267,
+  "category": "forts",
+  "subcategories": [
+   "forts/deccan"
+  ],
+  "blurb": "Bahmani-era fort with fine tile work."
+ },
+ {
+  "id": "chitradurga",
+  "name": "Chitradurga Fort",
+  "state": "Karnataka",
+  "lat": 14.213,
+  "lng": 76.3949,
+  "category": "forts",
+  "subcategories": [
+   "forts/deccan"
+  ],
+  "blurb": "Stone fort of seven concentric walls in the boulder hills of Karnataka."
+ },
+ {
+  "id": "shimla",
+  "name": "Shimla",
+  "state": "Himachal Pradesh",
+  "lat": 31.1033,
+  "lng": 77.1722,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Former summer capital of British India."
+ },
+ {
+  "id": "manali",
+  "name": "Manali",
+  "state": "Himachal Pradesh",
+  "lat": 32.2432,
+  "lng": 77.1892,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Mountain town at the head of the Kullu valley."
+ },
+ {
+  "id": "leh",
+  "name": "Leh",
+  "state": "Ladakh",
+  "lat": 34.1529,
+  "lng": 77.5773,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "High-altitude capital of Ladakh, at about 3,500 m."
+ },
+ {
+  "id": "darjeeling",
+  "name": "Darjeeling",
+  "state": "West Bengal",
+  "lat": 27.0375,
+  "lng": 88.2631,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Tea-garden hill town with views of Kangchenjunga."
+ },
+ {
+  "id": "gulmarg",
+  "name": "Gulmarg",
+  "state": "Jammu & Kashmir",
+  "lat": 34.05,
+  "lng": 74.38,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Meadow resort and ski destination in Kashmir."
+ },
+ {
+  "id": "nainital",
+  "name": "Nainital",
+  "state": "Uttarakhand",
+  "lat": 29.3919,
+  "lng": 79.4542,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Lake town in Kumaon."
+ },
+ {
+  "id": "mussoorie",
+  "name": "Mussoorie",
+  "state": "Uttarakhand",
+  "lat": 30.45,
+  "lng": 78.08,
+  "category": "hills",
+  "subcategories": [
+   "hills/himalayan"
+  ],
+  "blurb": "Ridge-top hill station above Dehradun."
+ },
+ {
+  "id": "ooty",
+  "name": "Ooty",
+  "state": "Tamil Nadu",
+  "lat": 11.41,
+  "lng": 76.7,
+  "category": "hills",
+  "subcategories": [
+   "hills/western-ghats-south"
+  ],
+  "blurb": "Udhagamandalam, the \"Queen of Hill Stations\" in the Nilgiris."
+ },
+ {
+  "id": "munnar",
+  "name": "Munnar",
+  "state": "Kerala",
+  "lat": 10.0892,
+  "lng": 77.0597,
+  "category": "hills",
+  "subcategories": [
+   "hills/western-ghats-south"
+  ],
+  "blurb": "Rolling tea estates in the Western Ghats of Kerala."
+ },
+ {
+  "id": "kodaikanal",
+  "name": "Kodaikanal",
+  "state": "Tamil Nadu",
+  "lat": 10.23,
+  "lng": 77.48,
+  "category": "hills",
+  "subcategories": [
+   "hills/western-ghats-south"
+  ],
+  "blurb": "Lake hill station in the Palani hills."
+ },
+ {
+  "id": "madikeri",
+  "name": "Madikeri, Coorg",
+  "state": "Karnataka",
+  "lat": 12.4209,
+  "lng": 75.7397,
+  "category": "hills",
+  "subcategories": [
+   "hills/western-ghats-south"
+  ],
+  "blurb": "Main town of Kodagu (Coorg), known for coffee."
+ },
+ {
+  "id": "mahabaleshwar",
+  "name": "Mahabaleshwar",
+  "state": "Maharashtra",
+  "lat": 17.925,
+  "lng": 73.6575,
+  "category": "hills",
+  "subcategories": [
+   "hills/western-ghats-south"
+  ],
+  "blurb": "Strawberry-growing hill station in the Sahyadris."
+ },
+ {
+  "id": "shillong",
+  "name": "Shillong",
+  "state": "Meghalaya",
+  "lat": 25.5822,
+  "lng": 91.8944,
+  "category": "hills",
+  "subcategories": [
+   "hills/northeast"
+  ],
+  "blurb": "Capital of Meghalaya, set among pine-covered hills."
+ },
+ {
+  "id": "sohra",
+  "name": "Sohra (Cherrapunji)",
+  "state": "Meghalaya",
+  "lat": 25.284,
+  "lng": 91.721,
+  "category": "hills",
+  "subcategories": [
+   "hills/northeast"
+  ],
+  "blurb": "Cherrapunji, among the wettest places on Earth, with living root bridges nearby."
+ },
+ {
+  "id": "tawang",
+  "name": "Tawang",
+  "state": "Arunachal Pradesh",
+  "lat": 27.5883,
+  "lng": 91.8653,
+  "category": "hills",
+  "subcategories": [
+   "hills/northeast"
+  ],
+  "blurb": "Home of the large Tawang Monastery, near the Himalayan crest."
+ },
+ {
+  "id": "gangtok",
+  "name": "Gangtok",
+  "state": "Sikkim",
+  "lat": 27.33,
+  "lng": 88.62,
+  "category": "hills",
+  "subcategories": [
+   "hills/northeast"
+  ],
+  "blurb": "Capital of Sikkim, with views of Kangchenjunga."
+ },
+ {
+  "id": "ziro",
+  "name": "Ziro",
+  "state": "Arunachal Pradesh",
+  "lat": 27.5387,
+  "lng": 93.8154,
+  "category": "hills",
+  "subcategories": [
+   "hills/northeast"
+  ],
+  "blurb": "Apatani valley of pine hills and rice fields."
+ },
+ {
+  "id": "taj-mahal",
+  "name": "Taj Mahal",
+  "state": "Uttar Pradesh",
+  "lat": 27.175,
+  "lng": 78.0419,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Shah Jahan's white-marble mausoleum for Mumtaz Mahal."
+ },
+ {
+  "id": "konark",
+  "name": "Konark Sun Temple",
+  "state": "Odisha",
+  "lat": 19.8875,
+  "lng": 86.0947,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco",
+   "temples/famous"
+  ],
+  "blurb": "13th-century temple built as the Sun god's chariot, with great carved stone wheels."
+ },
+ {
+  "id": "ellora",
+  "name": "Ellora Caves",
+  "state": "Maharashtra",
+  "lat": 20.0268,
+  "lng": 75.1771,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Rock-cut Buddhist, Hindu and Jain caves, including the monolithic Kailasa temple."
+ },
+ {
+  "id": "hampi",
+  "name": "Hampi (Stone Chariot)",
+  "state": "Karnataka",
+  "lat": 15.3423,
+  "lng": 76.4755,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Ruins of Vijayanagara; the Stone Chariot stands in the Vijaya Vitthala temple courtyard."
+ },
+ {
+  "id": "rani-ki-vav",
+  "name": "Rani ki Vav, Patan",
+  "state": "Gujarat",
+  "lat": 23.8589,
+  "lng": 72.1017,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Intricately carved 11th-century stepwell in Patan."
+ },
+ {
+  "id": "sanchi",
+  "name": "Sanchi Stupa",
+  "state": "Madhya Pradesh",
+  "lat": 23.4792,
+  "lng": 77.7397,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Great Stupa first commissioned by Ashoka, with richly carved gateways."
+ },
+ {
+  "id": "khajuraho",
+  "name": "Khajuraho Temples",
+  "state": "Madhya Pradesh",
+  "lat": 24.8544,
+  "lng": 79.9214,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco",
+   "temples/famous"
+  ],
+  "blurb": "Chandela-era temples famous for their sculpture."
+ },
+ {
+  "id": "ajanta",
+  "name": "Ajanta Caves",
+  "state": "Maharashtra",
+  "lat": 20.5533,
+  "lng": 75.7003,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Rock-cut Buddhist caves with ancient murals."
+ },
+ {
+  "id": "qutub-minar",
+  "name": "Qutub Minar",
+  "state": "Delhi",
+  "lat": 28.5244,
+  "lng": 77.1852,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Soaring 13th-century minaret in Delhi."
+ },
+ {
+  "id": "mahabodhi",
+  "name": "Mahabodhi Temple, Bodh Gaya",
+  "state": "Bihar",
+  "lat": 24.696,
+  "lng": 84.9913,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco",
+   "temples/famous"
+  ],
+  "blurb": "Temple at the site of the Buddha's enlightenment."
+ },
+ {
+  "id": "mahabalipuram",
+  "name": "Mahabalipuram Shore Temple",
+  "state": "Tamil Nadu",
+  "lat": 12.6164,
+  "lng": 80.1986,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Pallava-era shore temple on the Coromandel coast, part of the UNESCO site."
+ },
+ {
+  "id": "elephanta",
+  "name": "Elephanta Caves",
+  "state": "Maharashtra",
+  "lat": 18.9633,
+  "lng": 72.9314,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/unesco"
+  ],
+  "blurb": "Island caves in Mumbai harbour with the great three-headed Shiva sculpture."
+ },
+ {
+  "id": "mysore-palace",
+  "name": "Mysore Palace",
+  "state": "Karnataka",
+  "lat": 12.3039,
+  "lng": 76.6544,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "Royal palace of the Wodeyars, lit up with thousands of bulbs on Sundays and festivals."
+ },
+ {
+  "id": "hawa-mahal",
+  "name": "Hawa Mahal, Jaipur",
+  "state": "Rajasthan",
+  "lat": 26.9239,
+  "lng": 75.8267,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "Jaipur's honeycomb \"Palace of Winds\" facade."
+ },
+ {
+  "id": "city-palace-udaipur",
+  "name": "City Palace, Udaipur",
+  "state": "Rajasthan",
+  "lat": 24.5761,
+  "lng": 73.6836,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "Palace complex rising above Lake Pichola."
+ },
+ {
+  "id": "gateway-of-india",
+  "name": "Gateway of India",
+  "state": "Maharashtra",
+  "lat": 18.922,
+  "lng": 72.8347,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "Mumbai's waterfront arch, completed in 1924."
+ },
+ {
+  "id": "victoria-memorial",
+  "name": "Victoria Memorial, Kolkata",
+  "state": "West Bengal",
+  "lat": 22.5449,
+  "lng": 88.3425,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "White-marble memorial hall and museum in Kolkata."
+ },
+ {
+  "id": "charminar",
+  "name": "Charminar",
+  "state": "Telangana",
+  "lat": 17.3616,
+  "lng": 78.4747,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "Four-minaret monument at the heart of old Hyderabad."
+ },
+ {
+  "id": "india-gate",
+  "name": "India Gate",
+  "state": "Delhi",
+  "lat": 28.6129,
+  "lng": 77.2293,
+  "category": "heritage",
+  "subcategories": [
+   "heritage/palaces"
+  ],
+  "blurb": "War memorial arch on Kartavya Path, New Delhi."
+ },
+ {
+  "id": "corbett",
+  "name": "Jim Corbett National Park",
+  "state": "Uttarakhand",
+  "lat": 29.5486,
+  "lng": 78.9353,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "India's oldest national park, established in 1936."
+ },
+ {
+  "id": "ranthambore",
+  "name": "Ranthambore",
+  "state": "Rajasthan",
+  "lat": 26.0173,
+  "lng": 76.5026,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Tiger reserve around an old fort and lakes."
+ },
+ {
+  "id": "kaziranga",
+  "name": "Kaziranga",
+  "state": "Assam",
+  "lat": 26.6667,
+  "lng": 93.35,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks",
+   "heritage/unesco"
+  ],
+  "blurb": "Home to most of the world's one-horned rhinos."
+ },
+ {
+  "id": "bandhavgarh",
+  "name": "Bandhavgarh",
+  "state": "Madhya Pradesh",
+  "lat": 23.6994,
+  "lng": 80.9619,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Tiger reserve known for high tiger density."
+ },
+ {
+  "id": "kanha",
+  "name": "Kanha",
+  "state": "Madhya Pradesh",
+  "lat": 22.2275,
+  "lng": 80.645,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Sal and meadow tiger reserve, home of the hard-ground barasingha."
+ },
+ {
+  "id": "sundarbans",
+  "name": "Sundarbans (Sajnekhali)",
+  "state": "West Bengal",
+  "lat": 22.1242,
+  "lng": 88.8303,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks",
+   "heritage/unesco"
+  ],
+  "blurb": "Mangrove delta, home of swimming tigers; UNESCO-listed."
+ },
+ {
+  "id": "gir",
+  "name": "Gir",
+  "state": "Gujarat",
+  "lat": 21.1356,
+  "lng": 70.7967,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "The last home of the Asiatic lion."
+ },
+ {
+  "id": "periyar",
+  "name": "Periyar",
+  "state": "Kerala",
+  "lat": 9.5775,
+  "lng": 77.18,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Tiger reserve around Periyar lake, known for elephants."
+ },
+ {
+  "id": "tadoba",
+  "name": "Tadoba-Andhari",
+  "state": "Maharashtra",
+  "lat": 20.267,
+  "lng": 79.4945,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Maharashtra's oldest and largest tiger reserve."
+ },
+ {
+  "id": "bandipur",
+  "name": "Bandipur",
+  "state": "Karnataka",
+  "lat": 11.6617,
+  "lng": 76.6272,
+  "category": "wildlife",
+  "subcategories": [
+   "wildlife/national-parks"
+  ],
+  "blurb": "Tiger reserve in the Nilgiri Biosphere."
+ }
+]
